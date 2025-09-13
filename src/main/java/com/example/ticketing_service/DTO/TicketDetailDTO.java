@@ -9,10 +9,9 @@ import lombok.Data;
 public class TicketDetailDTO {
 
     @NotNull(message = "ID harus diisi!")
-    @Min(1)
-    private Long id;
+    private String id;
 
-    public Long getId() {
+    public String getId() {
         return id;
     }
 }

@@ -23,4 +23,11 @@ public class GlobalExceptionHandler {
 
         return ResponseEntity.badRequest().body(errorResponse.getErrorValidationFieldsList());
     }
+
+    @ExceptionHandler(Exception.class)
+    public ResponseEntity<ErrorResponse> handleAllExceptions(Exception ex) {
+        GenerateErrorResponse errorResponse = new GenerateErrorResponse();
+        return ResponseEntity.internalServerError()
+                .body(errorResponse.getSystemErrorResponse());
+    }
 }

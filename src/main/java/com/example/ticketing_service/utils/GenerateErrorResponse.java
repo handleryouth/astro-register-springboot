@@ -19,4 +19,10 @@ public class GenerateErrorResponse {
         long status = 400;
         return new ErrorResponse(status, message, errors);
     }
+
+    public ErrorResponse getSystemErrorResponse() {
+        String message = "Internal Server Error";
+        long status = 500;
+        return new ErrorResponse(status, message, errors);
+    }
 }

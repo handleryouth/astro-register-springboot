@@ -26,8 +26,8 @@ public class TicketServiceImpl implements TicketService {
     }
 
     @Override
-    public Optional<TicketDTO> getTicketById(TicketDetailDTO ticketDetailDTO) {
-        return ticketRepository.findById(ticketDetailDTO.getId()).map(this::convertToDTO);
+    public Optional<TicketDTO> getTicketById(long id) {
+        return ticketRepository.findById(id).map(this::convertToDTO);
     }
 
     @Override

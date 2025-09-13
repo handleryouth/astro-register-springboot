@@ -10,7 +10,7 @@ import java.util.Optional;
 public interface TicketService {
     List<TicketDTO> getAllTicket();
 
-    Optional<TicketDTO> getTicketById(TicketDetailDTO ticketDetailDTO);
+    Optional<TicketDTO> getTicketById(long id);
 
     TicketResponseDTO saveProduct(TicketDTO productDTO);
 }

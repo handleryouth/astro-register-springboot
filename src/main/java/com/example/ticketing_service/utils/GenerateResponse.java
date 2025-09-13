@@ -3,6 +3,7 @@ package com.example.ticketing_service.utils;
 public class GenerateResponse {
     private int status;
     private String Message;
+    private String Id;
 
     public int getStatus() {
         return status;
